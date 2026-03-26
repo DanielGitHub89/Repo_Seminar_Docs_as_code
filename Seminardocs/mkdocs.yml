@@ -1,0 +1,23 @@
+site_name: Webseite_docs
+theme: 
+  name: material
+  icon:
+    admonition:
+      note: octicons/check-16
+      info: octicons/info-16
+      tip: octicons/squirrel-16
+      warning: octicons/alert-16
+      
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+
+nav:
+  - index.md
+  - my_first_markdown_file.md
+  - kapitel:
+    - Unterseite: Mardown_001.md
+    - Unterseite2: Mardown_002.md
+    - Unterseite3: Mardown_003.md
